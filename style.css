@@ -1,0 +1,208 @@
+body {
+    background-color: silver;
+
+}
+
+h1 {
+    color: azure;
+    text-align: left;
+    font-size: 50px;
+    font-family: sans-serif;
+    text-align: center; 
+
+}
+
+h2 {
+    color: azure;
+    text-align: center;
+    font-size: 50px;
+    font-family: sans-serif;
+
+
+}
+
+h3 {
+    color: azure;
+    text-align: left;
+    font-size: 50px;
+    font-family: sans-serif;
+
+}
+
+h4 {
+    color: black;
+    text-align: left;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+p {
+    color: beige;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+
+
+}
+
+.topnav {
+    background-color: silver;
+    overflow: hidden;
+
+}
+
+.topnav a {
+    float: left;
+    color: s;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 19px;
+
+}
+
+.navigation {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+
+}
+
+.navigation li {
+    display: inline;
+    margin-left: 40px;
+font-size: 50px;
+}
+
+.navigation li a {
+    color: azure;
+    text-decoration:none ;
+    text-align: center;
+    
+    
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    color: seagreen;
+}
+
+ul li {
+    float: right;
+}
+
+ul li a {
+    display: block;
+    color: beige;
+    text-align: center;
+    padding: 16px 16px;
+    text-decoration: none;
+}
+
+.hero-section {
+    background-color: azure;
+    padding-top: 5px;
+    padding-bottom: 300px;
+    padding-left: 10px;
+    display: flex;
+    
+    margin: 0;
+    background-image: url(images/Home\ \(1\).png)
+
+
+    
+
+    
+}
+
+
+
+
+.footer-section {
+    background-color: silver;
+    padding-top: 5px;
+    padding-bottom: 25px;
+    padding-left: 10px;
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+
+}
+
+.footer-link {
+    color: oldlace;
+    text-decoration: none;
+
+}
+.about-us{
+    background-color: azure;
+    padding-top: 5px;
+    padding-bottom: 300px;
+    padding-left: 10px;
+    display: flexbox;
+    grid-template-columns: auto ;
+    margin: 0;
+    background-image: url(images/yeahman.png)
+
+}
+
+.mid-section {
+    background-color: azure;
+    padding-top: 5px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    display: inline-block;
+    grid-template-columns: auto auto;
+    margin: 0;
+    background-image: url(images/yeahman.png);
+
+}
+
+
+
+.sub-section {
+    background-color: antiquewhite;
+    padding-top: 5px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    display: grid;
+    grid-template-columns: auto auto;
+}
+.Services-section{
+     background-color: azure;
+    padding-top: 5px;
+    padding-bottom: 300px;
+    padding-left: 10px;
+    display: flexbox;
+    grid-template-columns: auto ;
+    margin: 0;
+    justify-content:center ;
+    gap: 20px;
+    background-image:url(images/background.png)
+}
+.column{
+    float: left;
+    width: 35.33%;
+    padding: 5px;
+}
+.row::after{
+    content: "";
+    clear: both ;
+    display: table;
+}
+.container{
+    display: flex;
+    gap: 20px;
+}
+.item{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.item img{
+    max-width: 100%;
+    height: auto;
+}
